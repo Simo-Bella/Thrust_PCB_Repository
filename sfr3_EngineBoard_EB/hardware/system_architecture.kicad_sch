@@ -1,0 +1,1004 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9c5257f4-39c8-4ba2-b207-6a95077428ce")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 168.91 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "367a02b8-8036-4ae9-a1d2-3c0ba5836240")
+	)
+	(junction
+		(at 168.91 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab615597-10f6-4084-82de-32d2d0816336")
+	)
+	(junction
+		(at 107.95 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4a8f9cf-94fa-40af-93f0-88e223d7870c")
+	)
+	(bus
+		(pts
+			(xy 147.32 69.85) (xy 156.21 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "000aae03-ba76-40c7-b5d4-ed6c799de77f")
+	)
+	(bus
+		(pts
+			(xy 161.29 74.93) (xy 161.29 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08e7cb0f-d137-45f4-b754-bd9c3300e86c")
+	)
+	(bus
+		(pts
+			(xy 147.32 77.47) (xy 163.83 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cf97507-5b9d-4a78-9490-966f9cc92b9d")
+	)
+	(wire
+		(pts
+			(xy 168.91 46.99) (xy 168.91 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22d688c2-6848-4a36-85af-5e0704117ba7")
+	)
+	(bus
+		(pts
+			(xy 147.32 74.93) (xy 161.29 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26fe9ffa-4999-4bc3-be59-cb3a839ef418")
+	)
+	(bus
+		(pts
+			(xy 157.48 87.63) (xy 147.32 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3012d933-0fd2-4016-ab82-f2a509a88475")
+	)
+	(wire
+		(pts
+			(xy 92.71 46.99) (xy 107.95 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "437d9c55-7dc7-494f-a973-d233a86ea682")
+	)
+	(bus
+		(pts
+			(xy 157.48 99.06) (xy 157.48 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ba7b6e-54a9-4e94-912b-6a226425bde9")
+	)
+	(wire
+		(pts
+			(xy 171.45 46.99) (xy 171.45 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd90f4c-25fc-4b83-b50f-e686bcd0b327")
+	)
+	(bus
+		(pts
+			(xy 147.32 72.39) (xy 158.75 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52b65c55-10c5-4ca9-8e1d-45518e94de52")
+	)
+	(wire
+		(pts
+			(xy 173.99 76.2) (xy 171.45 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "596e0ea7-7b7c-4f9c-8611-d68ab640751f")
+	)
+	(bus
+		(pts
+			(xy 173.99 99.06) (xy 157.48 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c2cd754-010c-4e53-bc26-6092d4188b63")
+	)
+	(wire
+		(pts
+			(xy 92.71 60.96) (xy 107.95 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fa28e90-209f-449d-9c24-a1765330278a")
+	)
+	(wire
+		(pts
+			(xy 173.99 46.99) (xy 171.45 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "775b49ae-9bed-4bc5-8b61-1450ef10ec2a")
+	)
+	(bus
+		(pts
+			(xy 92.71 68.58) (xy 111.76 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77a3b365-d8bb-4cf0-9edd-e1ec6754afde")
+	)
+	(bus
+		(pts
+			(xy 156.21 49.53) (xy 173.99 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bda614d-fc27-4ffa-953a-73f8131eb6e4")
+	)
+	(bus
+		(pts
+			(xy 147.32 81.28) (xy 173.99 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ce9a8d-f054-4a93-9389-456f5bbfdeb1")
+	)
+	(bus
+		(pts
+			(xy 163.83 57.15) (xy 173.99 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87002bf5-1f0d-43f1-8fe8-3eb65a3b238b")
+	)
+	(wire
+		(pts
+			(xy 171.45 62.23) (xy 173.99 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "888ebad6-e391-4e49-a082-52e67ebc49cf")
+	)
+	(bus
+		(pts
+			(xy 92.71 66.04) (xy 111.76 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f7b1e6-8673-4a41-829f-6892757777e1")
+	)
+	(wire
+		(pts
+			(xy 107.95 60.96) (xy 107.95 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf0ff1d-cdaf-4443-8d10-6563de0b0cd8")
+	)
+	(wire
+		(pts
+			(xy 92.71 71.12) (xy 111.76 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ebd5a0b-a331-405f-bc31-4423b46713af")
+	)
+	(bus
+		(pts
+			(xy 161.29 54.61) (xy 173.99 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08083df-4142-444f-8546-f65afa569176")
+	)
+	(wire
+		(pts
+			(xy 168.91 96.52) (xy 168.91 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2b8b8ea-7183-4731-9fbf-eed47f8e6a19")
+	)
+	(bus
+		(pts
+			(xy 156.21 69.85) (xy 156.21 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a880bce7-2777-44c3-81a9-1ed04bb36f29")
+	)
+	(wire
+		(pts
+			(xy 92.71 44.45) (xy 171.45 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af30fa43-eaf4-468d-a402-731445258203")
+	)
+	(wire
+		(pts
+			(xy 107.95 46.99) (xy 168.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4353d76-e04f-42c2-8f7b-dc435af9f892")
+	)
+	(wire
+		(pts
+			(xy 173.99 96.52) (xy 168.91 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93d0639-c9ef-48a6-9ad3-e7347699c86c")
+	)
+	(bus
+		(pts
+			(xy 158.75 52.07) (xy 173.99 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e7e333-6d53-4766-87b9-d7322d72b736")
+	)
+	(wire
+		(pts
+			(xy 92.71 63.5) (xy 111.76 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7a8d422-739a-4a6c-bffa-32fcf2464fe3")
+	)
+	(bus
+		(pts
+			(xy 163.83 77.47) (xy 163.83 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c58cee-abab-4a0d-9ec9-821b8e36ee5f")
+	)
+	(bus
+		(pts
+			(xy 158.75 72.39) (xy 158.75 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11c31c8-9ba8-4668-99f5-02651d0a5199")
+	)
+	(wire
+		(pts
+			(xy 173.99 78.74) (xy 168.91 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4dfe677-3df6-467f-97fc-a1cb90322810")
+	)
+	(bus
+		(pts
+			(xy 147.32 83.82) (xy 173.99 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8682959-35c5-428d-8db4-696426271090")
+	)
+	(wire
+		(pts
+			(xy 168.91 59.69) (xy 168.91 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c69e7c-77a1-44a4-a088-c99a2073aa49")
+	)
+	(wire
+		(pts
+			(xy 168.91 59.69) (xy 173.99 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb621d18-cccd-49dc-a153-9d793b3ebf0f")
+	)
+	(wire
+		(pts
+			(xy 171.45 76.2) (xy 171.45 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff1543fa-ba6b-4432-a65e-efb05c519080")
+	)
+	(sheet
+		(at 173.99 44.45)
+		(size 31.75 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "04f5520c-73d4-4061-81cf-92a0078ead14")
+		(property "Sheetname" "MCU PERIPHERALS"
+			(at 173.99 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.PERIPHERALS.kicad_sch"
+			(at 173.99 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAN" bidirectional
+			(at 173.99 52.07 180)
+			(uuid "67ec3ed0-1d6d-49bd-841f-968b70896df5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI" bidirectional
+			(at 173.99 49.53 180)
+			(uuid "da89036a-6408-4d5d-9e28-d60a9ec95c1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART" bidirectional
+			(at 173.99 54.61 180)
+			(uuid "e31eb134-dc4d-495c-8129-091b377cb4b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB" bidirectional
+			(at 173.99 57.15 180)
+			(uuid "05b293f5-21bb-4c75-9e20-d47351f845a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_5V" output
+			(at 173.99 46.99 180)
+			(uuid "69191f6a-5e38-4878-ba3a-69cee5fd6801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+24V" output
+			(at 173.99 59.69 180)
+			(uuid "e46030a6-1f0d-47ec-8a23-fe4bd9fb4e73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GLEN.ENABLE" output
+			(at 173.99 62.23 180)
+			(uuid "a5430cb7-577b-4aac-8027-622f74763585")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 73.66)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "336396dc-a7ae-4112-84e1-39ef21400a2d")
+		(property "Sheetname" "Electrovalve"
+			(at 173.99 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "electrovalve.kicad_sch"
+			(at 173.99 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+24V" input
+			(at 173.99 78.74 180)
+			(uuid "a889dda4-c60f-437d-b632-de76a083c323")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EV" input
+			(at 173.99 81.28 180)
+			(uuid "cd38a873-4fa3-491e-aaad-5924ef195dac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GLEN.ENABLE" input
+			(at 173.99 76.2 180)
+			(uuid "42d370d2-e87e-4a91-aeef-4f336ee03dc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C" bidirectional
+			(at 173.99 83.82 180)
+			(uuid "fe1fef55-913c-4e61-8bb9-a68a38b5bc0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 93.98)
+		(size 31.75 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "781d9fd8-3263-40b2-adeb-18f7d93182ca")
+		(property "Sheetname" "Servo"
+			(at 173.99 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Servo.kicad_sch"
+			(at 173.99 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+24V" input
+			(at 173.99 96.52 180)
+			(uuid "05425448-09a0-44c3-852d-6c9c6d952f6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SERVO" output
+			(at 173.99 99.06 180)
+			(uuid "08acb66c-29d5-4976-abc8-d171d4a23eb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 53.34)
+		(size 35.56 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8570c2ff-1171-4f76-a14a-4435b85e4a3a")
+		(property "Sheetname" "MCU"
+			(at 111.76 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 111.76 90.7546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 111.76 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "CAN" bidirectional
+			(at 147.32 72.39 0)
+			(uuid "69282203-a638-4fb6-b97e-b6a30979a869")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EV" output
+			(at 147.32 81.28 0)
+			(uuid "b65866bf-c8d5-4b8b-af36-358cc98f51c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C" bidirectional
+			(at 147.32 83.82 0)
+			(uuid "40617e1a-c5af-4653-b598-d4dc4fa9b78f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LI" input
+			(at 111.76 63.5 180)
+			(uuid "607f486a-0be5-4422-b0fc-2c929fa3d844")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PI" input
+			(at 111.76 66.04 180)
+			(uuid "2ab54a21-b7f2-4fa0-91dd-3cb37a94afa2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PR_CONTROLLER" output
+			(at 111.76 71.12 180)
+			(uuid "030ade70-7895-4fa0-b1f6-96a295602a53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI" bidirectional
+			(at 147.32 69.85 0)
+			(uuid "9957bb9f-efe8-4acc-b2c2-9de7223a0363")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART" bidirectional
+			(at 147.32 74.93 0)
+			(uuid "fc8fe96e-4293-45cd-8303-4e43ac724bf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB" bidirectional
+			(at 147.32 77.47 0)
+			(uuid "257b3361-e1d9-4a77-9af3-bedaa5704af7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TI" input
+			(at 111.76 68.58 180)
+			(uuid "a4c41dfb-6886-4dd8-804d-29cdbef3428f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SERVO" output
+			(at 147.32 87.63 0)
+			(uuid "79435973-c4de-4f8f-9b9e-7324492acc8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 58.42)
+		(size 20.32 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b89eea44-f47f-459e-826f-0eb0ccb7b3f6")
+		(property "Sheetname" "Analog Frontend"
+			(at 72.39 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog_frontend.kicad_sch"
+			(at 72.39 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LI" output
+			(at 92.71 63.5 0)
+			(uuid "1f11dc3e-6e2b-4058-877e-d51692ed196a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PI" output
+			(at 92.71 66.04 0)
+			(uuid "0e944b9b-b078-461a-bcba-ef47b2e500d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TI" output
+			(at 92.71 68.58 0)
+			(uuid "1bf67db8-f272-49a4-98a8-71ff49b56a4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PR_CONTROLLER" input
+			(at 92.71 71.12 0)
+			(uuid "61e3e50c-185a-493d-9197-aad5bf326633")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+24V" input
+			(at 92.71 60.96 0)
+			(uuid "3e3e577e-081d-44f6-a1f6-dc91d2797d2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 41.91)
+		(size 20.32 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e60f75ee-9f19-4c07-a18a-d57502b6cbe1")
+		(property "Sheetname" "power_management"
+			(at 72.39 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_management.kicad_sch"
+			(at 72.39 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 72.39 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "+24V" input
+			(at 92.71 46.99 0)
+			(uuid "890463b1-2d41-4f3c-8ccb-1ba1a32e8ed9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_5V" input
+			(at 92.71 44.45 0)
+			(uuid "87ab256a-2c2c-4d3f-8929-30c76289dd66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sfr3_EngineBoard"
+				(path "/39b1696e-9d6a-4e73-9d0e-2dde98c2ba4c/1f2f796e-a13c-4c95-a4a8-2a6cc8a8795f"
+					(page "7")
+				)
+			)
+		)
+	)
+)

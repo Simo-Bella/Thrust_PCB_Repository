@@ -1,0 +1,41 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "35acd851-f494-45ac-99e5-bc662bcf55e4")
+	(paper "A4")
+	(lib_symbols)
+	(text "Block Diagram"
+		(exclude_from_sim no)
+		(at 16.256 16.51 0)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "97cc1a89-f739-4705-81d7-b031a2088271")
+	)
+	(text_box "block_diagram.pdf"
+		(exclude_from_sim no)
+		(at 34.29 36.83 0)
+		(size 232.41 119.38)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 6.35 6.35)
+				(thickness 0.7938)
+			)
+		)
+		(uuid "90acb4dd-58e3-4fc5-8030-264da9677f05")
+	)
+)

@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "2250540271") (type "KiCad") (uri "${KIPRJMOD}/libs/Connector/2250540271.kicad_sym") (options "") (descr ""))
+	(lib (name "2250540371") (type "KiCad") (uri "${KIPRJMOD}/libs/Connector/2250540371.kicad_sym") (options "") (descr ""))
+	(lib (name "2250540471") (type "KiCad") (uri "${KIPRJMOD}/libs/Connector/2250540471.kicad_sym") (options "") (descr ""))
+	(lib (name "2250540671") (type "KiCad") (uri "${KIPRJMOD}/libs/Connector/2250540671.kicad_sym") (options "") (descr ""))
+)

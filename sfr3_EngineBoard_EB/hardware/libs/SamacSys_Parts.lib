@@ -1,0 +1,201 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model NE555DR
+#/6648/2/2.37/8/4/Integrated Circuit
+DEF NE555DR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 600 50 H V L CNN
+F1 "NE555DR" 1050 500 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1050 400 50 H I L CNN
+F3 "http://www.ti.com/lit/ds/symlink/ne555.pdf" 1050 300 50 H I L CNN
+F4 "Single Precision Timer" 1050 200 50 H I L CNN "Description"
+F5 "1.75" 1050 100 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 0 50 H I L CNN "Manufacturer_Name"
+F7 "NE555DR" 1050 -100 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-NE555DR" 1050 -200 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.com/Search/Refine.aspx?Keyword=595-NE555DR" 1050 -300 50 H I L CNN "Mouser Price/Stock"
+F10 "1218414" 1050 -400 50 H I L CNN "RS Part Number"
+F11 "http//uk.rs-online.com/web/p/products/1218414" 1050 -500 50 H I L CNN "RS Price/Stock"
+DRAW
+X GND 1 600 -1000 200 U 50 50 0 0 B
+X TRIG 2 0 -400 200 R 50 50 0 0 B
+X OUT 3 1200 -200 200 L 50 50 0 0 B
+X ~RESET 4 0 0 200 R 50 50 0 0 B
+X CONT 5 500 600 200 D 50 50 0 0 B
+X THRES 6 0 -300 200 R 50 50 0 0 B
+X DISCH 7 0 -100 200 R 50 50 0 0 B
+X VCC 8 700 600 200 D 50 50 0 0 B
+P 5 0 1 6 200 400 1000 400 1000 -800 200 -800 200 400 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model INA226AIDGSR
+#/255483/2049850/2.50/10/3/Integrated Circuit
+DEF INA226AIDGSR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "INA226AIDGSR" 1050 200 50 H V L CNN
+F2 "SOP50P490X110-10N" 1050 100 50 H I L CNN
+F3 "https://componentsearchengine.com/Datasheets/1/INA226AIDGSR.pdf" 1050 0 50 H I L CNN
+F4 "36-V, Bi-Directional, Ultra-High Accuracy, Low-/High-Side, I2C Out Current/Power Monitor w/ Alert" 1050 -100 50 H I L CNN "Description"
+F5 "1.1" 1050 -200 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "INA226AIDGSR" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-INA226AIDGSR" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/INA226AIDGSR?qs=tQG3bEuiOZD4quG3egR36g%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "INA226AIDGSR" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ina226aidgsr/texas-instruments.html?utm_currency=USD&region=nac" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X A1 1 0 0 200 R 50 50 0 0 P
+X A0 2 0 -100 200 R 50 50 0 0 P
+X ALERT 3 0 -200 200 R 50 50 0 0 P
+X SDA 4 0 -300 200 R 50 50 0 0 P
+X SCL 5 0 -400 200 R 50 50 0 0 P
+X IN+ 10 1200 0 200 L 50 50 0 0 P
+X IN- 9 1200 -100 200 L 50 50 0 0 P
+X VBUS 8 1200 -200 200 L 50 50 0 0 P
+X GND 7 1200 -300 200 L 50 50 0 0 P
+X VS 6 1200 -400 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -500 200 -500 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model NCV8460ADR2G
+#/655269/2049850/2.50/8/2/Integrated Circuit
+DEF NCV8460ADR2G IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "NCV8460ADR2G" 1050 200 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1050 100 50 H I L CNN
+F3 "https://www.onsemi.com/pub/Collateral/NCV8460-D.PDF" 1050 0 50 H I L CNN
+F4 "Short Circuit Protection; Thermal Shutdown with Automatic Restart; Open Load Detection in ON and OFF state; Diagnostic Output; Undervoltage and Overvoltage Shutdown; Very Low Standby Current; ESD Protection" 1050 -100 50 H I L CNN "Description"
+F5 "1.75" 1050 -200 50 H I L CNN "Height"
+F6 "onsemi" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "NCV8460ADR2G" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "863-NCV8460ADR2G" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/onsemi/NCV8460ADR2G?qs=8%252BXDBfnGdBxxmIq1dfdC6w%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "NCV8460ADR2G" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ncv8460adr2g/on-semiconductor" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X GND 1 0 0 200 R 50 50 0 0 P
+X IN 2 0 -100 200 R 50 50 0 0 P
+X STAT 3 0 -200 200 R 50 50 0 0 P
+X NC 4 0 -300 200 R 50 50 0 0 N
+X VD_2 8 1200 0 200 L 50 50 0 0 P
+X OUT_2 7 1200 -100 200 L 50 50 0 0 P
+X OUT_1 6 1200 -200 200 L 50 50 0 0 P
+X VD_1 5 1200 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model UCC27324DR
+#/5357299/2049850/2.50/8/3/Integrated Circuit
+DEF UCC27324DR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "UCC27324DR" 1050 200 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1050 100 50 H I L CNN
+F3 "https://www.ti.com/lit/gpn/UCC27324" 1050 0 50 H I L CNN
+F4 "Driver 4.5A 2-OUT Low Side Non-Inv 8-Pin SOIC T/R" 1050 -100 50 H I L CNN "Description"
+F5 "1.75" 1050 -200 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "UCC27324DR" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-UCC27324DR" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/UCC27324DR?qs=eJkN62t4xTX%252B3z9fp2RwoQ%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "UCC27324DR" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ucc27324dr/texas-instruments.html?utm_currency=USD&region=nac" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X N/A_1 1 0 0 200 R 50 50 0 0 P
+X INA 2 0 -100 200 R 50 50 0 0 P
+X GND 3 0 -200 200 R 50 50 0 0 P
+X INB 4 0 -300 200 R 50 50 0 0 P
+X N/A_2 8 1200 0 200 L 50 50 0 0 P
+X OUTA 7 1200 -100 200 L 50 50 0 0 P
+X VDD 6 1200 -200 200 L 50 50 0 0 P
+X OUTB 5 1200 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model W25N02KVZEIR
+#/13512346/2049850/2.50/9/2/Integrated Circuit
+DEF W25N02KVZEIR IC 0 30 Y Y 1 F N
+F0 "IC" 1650 300 50 H V L CNN
+F1 "W25N02KVZEIR" 1650 200 50 H V L CNN
+F2 "SON127P800X600X80-9N-D" 1650 100 50 H I L CNN
+F3 "https://www.winbond.com/resource-files/W25N02KVxxIRU_Datasheet_20210625_G.pdf" 1650 0 50 H I L CNN
+F4 "NAND Flash 2G-bit Serial NAND flash, 3V" 1650 -100 50 H I L CNN "Description"
+F5 "0.8" 1650 -200 50 H I L CNN "Height"
+F6 "Winbond" 1650 -300 50 H I L CNN "Manufacturer_Name"
+F7 "W25N02KVZEIR" 1650 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "454-W25N02KVZEIR" 1650 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Winbond/W25N02KVZEIR?qs=YwPsRIUVAOeLKi4%2F%2FEoBOQ%3D%3D" 1650 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "W25N02KVZEIR" 1650 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/w25n02kvzeir/winbond-electronics.html?utm_currency=USD&region=nac" 1650 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~CS 1 0 0 200 R 50 50 0 0 P
+X DO_(IO1) 2 0 -100 200 R 50 50 0 0 P
+X ~WP_(IO2) 3 0 -200 200 R 50 50 0 0 P
+X GND 4 0 -300 200 R 50 50 0 0 P
+X EP 9 900 -800 200 U 50 50 0 0 P
+X VCC 8 1800 0 200 L 50 50 0 0 P
+X ~HOLD_(IO3) 7 1800 -100 200 L 50 50 0 0 P
+X CLK 6 1800 -200 200 L 50 50 0 0 P
+X DI_(IO0) 5 1800 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1600 100 1600 -600 200 -600 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model TCAN1042VDRBTQ1
+#/962964/2049850/2.50/9/3/Integrated Circuit
+DEF TCAN1042VDRBTQ1 IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "TCAN1042VDRBTQ1" 1050 200 50 H V L CNN
+F2 "SON65P300X300X100-9N-D" 1050 100 50 H I L CNN
+F3 "http://www.ti.com/lit/gpn/tcan1042v-q1" 1050 0 50 H I L CNN
+F4 "Automotive Fault Protected CAN Transceiver With Flexible Data-Rate" 1050 -100 50 H I L CNN "Description"
+F5 "1" 1050 -200 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "TCAN1042VDRBTQ1" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-TCAN1042VDRBTQ1" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN1042VDRBTQ1?qs=HXFqYaX1Q2wv7WXgCzMaig%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "TCAN1042VDRBTQ1" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/tcan1042vdrbtq1/texas-instruments?region=nac" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X TXD 1 0 0 200 R 50 50 0 0 P
+X GND 2 0 -100 200 R 50 50 0 0 P
+X VCC 3 0 -200 200 R 50 50 0 0 P
+X RXD 4 0 -300 200 R 50 50 0 0 P
+X EP 9 600 -800 200 U 50 50 0 0 P
+X STB 8 1200 0 200 L 50 50 0 0 P
+X CANH 7 1200 -100 200 L 50 50 0 0 P
+X CANL 6 1200 -200 200 L 50 50 0 0 P
+X NC 5 1200 -300 200 L 50 50 0 0 N
+P 5 0 1 6 200 100 1000 100 1000 -600 200 -600 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model AD8223BRMZ-R7
+#/632188/2049850/2.50/8/3/Integrated Circuit
+DEF AD8223BRMZ-R7 IC 0 30 Y Y 1 F N
+F0 "IC" 950 300 50 H V L CNN
+F1 "AD8223BRMZ-R7" 950 200 50 H V L CNN
+F2 "SOP65P490X110-8N" 950 100 50 H I L CNN
+F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8223.pdf" 950 0 50 H I L CNN
+F4 "Instrumentation Amplifiers Single supply Low cost Intrumentation Am" 950 -100 50 H I L CNN "Description"
+F5 "1.1" 950 -200 50 H I L CNN "Height"
+F6 "584-AD8223BRMZ-R7" 950 -300 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8223BRMZ-R7?qs=%2FtpEQrCGXCzXrgqyyqjsOg%3D%3D" 950 -400 50 H I L CNN "Mouser Price/Stock"
+F8 "Analog Devices" 950 -500 50 H I L CNN "Manufacturer_Name"
+F9 "AD8223BRMZ-R7" 950 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X -RG 1 0 0 200 R 50 50 0 0 P
+X -IN 2 0 -100 200 R 50 50 0 0 P
+X +IN 3 0 -200 200 R 50 50 0 0 P
+X -VS 4 0 -300 200 R 50 50 0 0 P
+X +RG 8 1100 0 200 L 50 50 0 0 P
+X +VS 7 1100 -100 200 L 50 50 0 0 P
+X OUT 6 1100 -200 200 L 50 50 0 0 P
+X REF 5 1100 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 900 100 900 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

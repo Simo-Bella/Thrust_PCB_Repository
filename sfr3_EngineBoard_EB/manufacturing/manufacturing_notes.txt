@@ -1,0 +1,14 @@
+PROJECT: sfr3_EngineBoard_EB
+
+BOARD DIMENSIONS:
+- Width (X): ??
+- Height (Y): ??
+
+BOARD TYPE:
+- Layers count: ??
+- Material: ??
+- Thickness: ??
+
+??
+
+Accept manufacturer standard tollerances unless otherwise specified

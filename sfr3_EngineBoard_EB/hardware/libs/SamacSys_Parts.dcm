@@ -1,0 +1,45 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NE555DR
+D Single Precision Timer
+K
+F http://www.ti.com/lit/ds/symlink/ne555.pdf
+$ENDCMP
+#
+$CMP INA226AIDGSR
+D 36-V, Bi-Directional, Ultra-High Accuracy, Low-/High-Side, I2C Out Current/Power Monitor w/ Alert
+K
+F https://componentsearchengine.com/Datasheets/1/INA226AIDGSR.pdf
+$ENDCMP
+#
+$CMP NCV8460ADR2G
+D Short Circuit Protection; Thermal Shutdown with Automatic Restart; Open Load Detection in ON and OFF state; Diagnostic Output; Undervoltage and Overvoltage Shutdown; Very Low Standby Current; ESD Protection
+K
+F https://www.onsemi.com/pub/Collateral/NCV8460-D.PDF
+$ENDCMP
+#
+$CMP UCC27324DR
+D Driver 4.5A 2-OUT Low Side Non-Inv 8-Pin SOIC T/R
+K
+F https://www.ti.com/lit/gpn/UCC27324
+$ENDCMP
+#
+$CMP W25N02KVZEIR
+D NAND Flash 2G-bit Serial NAND flash, 3V
+K
+F https://www.winbond.com/resource-files/W25N02KVxxIRU_Datasheet_20210625_G.pdf
+$ENDCMP
+#
+$CMP TCAN1042VDRBTQ1
+D Automotive Fault Protected CAN Transceiver With Flexible Data-Rate
+K
+F http://www.ti.com/lit/gpn/tcan1042v-q1
+$ENDCMP
+#
+$CMP AD8223BRMZ-R7
+D Instrumentation Amplifiers Single supply Low cost Intrumentation Am
+K
+F https://www.analog.com/media/en/technical-documentation/data-sheets/AD8223.pdf
+$ENDCMP
+#
+#End Doc Library
